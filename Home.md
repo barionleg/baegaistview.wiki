@@ -1,9 +1,16 @@
 [Welcome to the baegaistview wiki!](https://github.com/barionleg/baegaistview/wiki/Home)
 
+"жесть"
+
+https://gist.github.com/barionleg/
+
 https://barionleg.github.io/baegaistview/?7ecfc76c37dedd57f141c20da46eae8b
 
 ![image](https://github.com/user-attachments/assets/1bc9661d-f405-4e66-99a4-e22538cd7669)
 
+https://barionleg.github.io/baegaistview/?5461b812fb996b06fb8c86cc65e98f7f
+
+![image](https://github.com/user-attachments/assets/90285eb0-943a-4cbb-b790-a9265e220518)
 
 https://barionleg.github.io/baegaistview/?c6356f2cc058f23377f285bb20fe5b2a
 
