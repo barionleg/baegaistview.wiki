@@ -4,7 +4,7 @@
 
 https://barionleg.github.io/baegaistview/?
 
-![image](https://github.com/user-attachments/assets/80b10d6e-afb7-42d9-ad0e-89d5cd25962b)
+![image](https://github.com/user-attachments/assets/f999cfd6-f13e-4591-bac4-ce9ee2708721)
 
 
 https://gist.github.com/barionleg/
