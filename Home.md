@@ -1,1 +1,21 @@
 Welcome to the baegaistview wiki!
+
+
+https://barionleg.github.io/baegaistview/?87746f16b83cb9d5371394a001cbd772
+
+![image](https://github.com/user-attachments/assets/7c95ed91-71dc-40ca-a483-c3371762f403)
+
+
+
+
+
+https://barionleg.github.io/baegaistview/?a241f6c768bb0db42dc77e0c62498425
+
+![image](https://github.com/user-attachments/assets/980bcc21-f892-45c0-b677-24df98bd59e2)
+
+# Playng barcode
+
+https://barionleg.github.io/baegaistview/?febc35d549fa1b44fac1123a4f0af495
+
+![image](https://github.com/user-attachments/assets/81986565-2235-4ced-b727-03083901ba5b)
+
