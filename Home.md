@@ -23,22 +23,20 @@ https://barionleg.github.io/baegaistview/?c6356f2cc058f23377f285bb20fe5b2a
 
 https://barionleg.github.io/baegaistview/?87746f16b83cb9d5371394a001cbd772
 
-![image](https://github.com/user-attachments/assets/7c95ed91-71dc-40ca-a483-c3371762f403)
-
-
-
-
+![image](https://github.com/user-attachments/assets/46e3db02-8b91-4285-8f5a-0a9f5d35c53e)
 
 https://barionleg.github.io/baegaistview/?a241f6c768bb0db42dc77e0c62498425
 
-![image](https://github.com/user-attachments/assets/980bcc21-f892-45c0-b677-24df98bd59e2)
+![image](https://github.com/user-attachments/assets/74ecf198-3119-488d-8e00-a6de1f58e939)
 
 # Playng barcode
 
 https://barionleg.github.io/baegaistview/?febc35d549fa1b44fac1123a4f0af495
 
-![image](https://github.com/user-attachments/assets/81986565-2235-4ced-b727-03083901ba5b)
+![image](https://github.com/user-attachments/assets/6a99b414-9be9-43fc-9899-152393e7baab)
 
 https://barionleg.github.io/baegaistview/?a074bfd589a9f677e675c8c7266a71cd
+
+![image](https://github.com/user-attachments/assets/2e4432ab-937f-41e2-ac61-ee921cfef4da)
 
 
