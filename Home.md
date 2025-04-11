@@ -15,7 +15,7 @@ https://barionleg.github.io/baegaistview/?7ecfc76c37dedd57f141c20da46eae8b
 
 https://barionleg.github.io/baegaistview/?5461b812fb996b06fb8c86cc65e98f7f
 
-![image](https://github.com/user-attachments/assets/90285eb0-943a-4cbb-b790-a9265e220518)
+![image](https://github.com/user-attachments/assets/316268b2-9c21-41e0-8909-e752a6fc5ed0)
 
 https://barionleg.github.io/baegaistview/?c6356f2cc058f23377f285bb20fe5b2a
 
