@@ -39,4 +39,7 @@ https://barionleg.github.io/baegaistview/?a074bfd589a9f677e675c8c7266a71cd
 
 ![image](https://github.com/user-attachments/assets/2e4432ab-937f-41e2-ac61-ee921cfef4da)
 
+https://barionleg.github.io/baegaistview/?018f218c5c8f7c668de30964ce4f3048
+
+![image](https://github.com/user-attachments/assets/543c1499-b039-42c9-b3f0-59fab42f5690)
 
