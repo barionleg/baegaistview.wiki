@@ -43,3 +43,8 @@ https://barionleg.github.io/baegaistview/?018f218c5c8f7c668de30964ce4f3048
 
 ![image](https://github.com/user-attachments/assets/543c1499-b039-42c9-b3f0-59fab42f5690)
 
+inte varje gist är fö® att spela upp med det här tools gau; mest har jag för olikahögttillkommellser som det här: 
+
+https://gist.github.com/barionleg/2c5e9d0bf253a6e33c3e199877000cda
+
+tja om hon behöver mitt hjälp det bara skicka någon av mitt vännina till mig ... collassnicor mm ...
