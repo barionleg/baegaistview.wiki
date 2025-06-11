@@ -2,4 +2,6 @@
 
 [wiev baegaistview wiki!](https://github.com/barionleg/baegaistview/wiki/Home)
 
-![image](https://gist.github.com/user-attachments/assets/f1acc739-9752-4678-9536-92cfc9e7c56a)
+○
+
+[○](https://gist.github.com/user-attachments/assets/f1acc739-9752-4678-9536-92cfc9e7c56a)
