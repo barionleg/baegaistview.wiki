@@ -27,6 +27,3 @@ https://gist.github.com/barionleg/8a9e0694a8e9647e80d8d223503c85b9
 ![image](https://github.com/user-attachments/assets/017ef3f5-72ad-4d1e-b504-9dc9a0a8eb9b)
 
 
-
-![image](https://github.com/user-attachments/assets/253e187d-9470-4065-a861-b9503e946ea6)
-
