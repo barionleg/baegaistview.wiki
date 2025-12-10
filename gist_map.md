@@ -1,4 +1,4 @@
-gist_map at [react-force-graph](https://github.com/barionleg/react-force-graph/wiki)
+[baegaistview gist_map](https://github.com/barionleg/baegaistview/wiki/gist_map/) at [react-force-graph](https://github.com/barionleg/react-force-graph/wiki)
 
 https://barionleg.github.io/react-force-graph/example/ekimBostock/blocks.org/index.html
 
